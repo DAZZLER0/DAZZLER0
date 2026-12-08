@@ -2,112 +2,95 @@
 
 # ⚡ Anant Tiwary
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Software+Engineer;AI+Systems+%26+LLM+Agents;Low-Latency+C%2B%2B+Developer;Full-Stack+MERN+Engineer" alt="Typing SVG" /></a>
+
+**Building End-to-End Software: From LLM Coding Agents to Low-Latency C++ Systems**
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=750&lines=Software+Engineer;Low-Latency+Systems+Architect;Quantitative+Finance+Enthusiast;Full-Stack+Developer;C%2B%2B+%7C+Problem+Solving" />
+  <img src="https://komarev.com/ghpvc/?username=DAZZLER0&label=Profile%20Views&color=BB9AF7&style=for-the-badge" alt="Profile Views" />
 </p>
-
-**Architecting High-Performance Systems • Low-Latency Architecture • AI Integration • Problem Solving**
-
-<img src="https://komarev.com/ghpvc/?username=DAZZLER0&label=Profile%20Views&color=BB9AF7&style=for-the-badge"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ananttiwary007)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ananttiwary007@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/ananttiwary007/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=white)](https://leetcode.com/u/ananttiwary007/)
+
+---
 
 </div>
 
----
+## 🚀 About Me
 
-# 🚀 About Me
+I am a final-year B.Tech student at **NIT Kurukshetra** (graduating May 2027) who builds software end to end—spanning TypeScript LLM coding agents, Python/Docker agentic code-generation pipelines, low-latency C++ trading engines, and full-stack MERN applications.
 
-🎓 B.Tech Student at **NIT Kurukshetra** (2023 - 2027)
-
-💻 Software Engineer specializing in **C++, Python, React, and Node.js**
-
-🧠 Passionate about **Low-Latency Systems**, Inter-Process Communication (IPC), and complex Data Structures.
-
-🤖 Interested in **Quantitative Finance**, AI-integrated platforms (3D Kinematics), and highly scalable backends.
+- 🎓 **Education:** B.Tech at National Institute of Technology, Kurukshetra (Aug 2023 – May 2027)
+- ⚙️ **Engineering Mindset:** Focused on deterministic execution, clean modular architectures, and high-performance systems from first principles.
+- 🎯 **Current Focus:** Multi-agent LLM orchestration, streaming tool-use systems, containerized sandboxing, and low-latency C++ infrastructure.
+- 💼 **Availability:** Open to **Software Engineer / SDE internships** now and **full-time roles starting July 2027**.
 
 ---
 
-# 🏆 Achievements
+## 🏆 Competitive Programming & Achievements
 
-- 🥇 **Top 50 Global Finalist** – Visionary Hackathon 2.0 (Mettl Xathon) out of thousands of teams.
-- 💻 Active Competitive Programmer, maintaining a strong problem-solving track record tracked via Codolio.
-- 🎯 Secured All India Rank of 41k in national JEE Mains (2023).
-- 🌱 Demonstrated civic leadership as an active member of NSS NIT Kurukshetra.
+I actively practice algorithmic problem-solving with a strong foundation in Data Structures, Algorithms, OS, DBMS, and Computer Networks.
 
----
-
-# 💼 Featured Projects
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| **[Low-Latency Quant Trading Bot](https://github.com/DAZZLER0/low-latency-trading-architecture)** | Dual-language trading system bridging a PyTorch ML engine with a C++ execution engine for sub-millisecond IPC. | C++, Python, PyTorch, Winsock2 |
-| **[KineticCare](https://github.com/Dushyant107/KineticCare)** | AI-powered physiotherapy platform yielding ±2.3° mean absolute error using pose estimation and 3D visualization. | React, MediaPipe, Three.js, Node.js |
-| **[NextTalk](https://github.com/DAZZLER0/nexTTalk)** | Full-stack scalable real-time chat application with JWT authentication and low-latency bidirectional messaging. | Node.js, Express, React, Socket.IO |
+- **Algorithmic Problem Solving:** Peak rating of **1700 on LeetCode** (300+ problems), **Pupil on Codeforces**, and **500+ problems solved** across platforms.
+- **Hackathon Excellence:** **Top 50** out of thousands of teams in **VISIONARY Hackathon 2.0 (Mettl Xathon)** as team lead for *KineticCare*.
+- **Civic Leadership:** Active Member of **NSS NIT Kurukshetra**, organizing cleanliness drives and blood donation camps.
 
 ---
 
-# ⚙️ Tech Stack
+## 💼 Featured Engineering Projects
 
-### Languages
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,c,python,js"/>
+| Project & Stack | Problem Solved | Key Engineering Feats |
+| :--- | :--- | :--- |
+| **[Cogent: Terminal AI Coding Agent](https://github.com/DAZZLER0/cogent-cli)**<br/>*TypeScript, Node.js 22, Anthropic API, Gemini API, Groq, Ink* | Unified terminal-native AI coding workflow across multiple LLM providers with safe local tool execution. | Built a streaming tool-use loop over Anthropic, Gemini, and Groq behind a single `Provider` interface using async generators. Implemented 15 JSON-Schema tools (File Ops, Bash, Grep, 8 Git tools) with permission prompts, JSONL session persistence/resume, context-window compaction, and a parser recovering raw-text Llama tool calls from Groq. |
+| **[Agentic C++ Code Generation Sandbox](https://github.com/DAZZLER0/agentic-cpp-sandbox)**<br/>*Python, LangGraph, Docker, GCC, ASan/UBSan, Streamlit* | Automated, secure generation and verification of bug-free C++ code using multi-agent orchestration. | Designed a LangGraph pipeline (spec, test gen, dual oracles, coder, critic) compiling and running C++ in a locked-down, network-isolated Docker container with memory/process limits. Built a 3-attempt automated repair loop, ASan/UBSan sanitizer rebuilds, and dual-oracle held-out test scoring. |
+| **[Low-Latency Quantitative Trading System](https://github.com/DAZZLER0/low-latency-trading-architecture)**<br/>*C++, Python, PyTorch, TCP/IP Sockets (Winsock2)* | Bridged ML inference and high-speed trade execution without file I/O overhead. | Linked a PyTorch MLP inference server (SMA/RSI features over a 200-tick buffer) to a C++ execution engine over TCP sockets for sub-millisecond IPC. Implemented a C++ finite state machine with institutional risk controls (5% hard stop-loss, 20% position-size cap, fee-adjusted entries/exits). |
+| **[KineticCare: AI Physiotherapy Platform](https://github.com/Dushyant107/KineticCare)**<br/>*React, Node.js, Express, MongoDB, MediaPipe, TensorFlow.js, Three.js, Tailwind CSS* | Democratized physical therapy through an accessible, browser-based AI form-validation platform. | Led a 4-person team. Used MediaPipe BlazePose to track 33 body landmarks at 30 FPS with sub-30ms Three.js 3D skeletal overlays. Computed joint angles via 3D vector math ($\pm2.3^{\circ}$ MAE) and built a hysteresis rep-counting state machine with Web Speech voice feedback. |
+| **[NextTalk: Real-Time Chat Application](https://github.com/DAZZLER0/nexTTalk)**<br/>*Node.js, Express.js, React.js, MongoDB, Socket.io, JWT* | Delivered scalable, low-latency bidirectional messaging for concurrent users. | Developed a full-stack MERN chat application with JWT authentication, MVC-structured RESTful APIs, Socket.io two-way real-time messaging, and MongoDB message persistence. |
+
+---
+
+## ⚡ Engineering Stack
+
+### 💻 Languages & Frameworks
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,js,nodejs,express,react,tailwind,html,css" />
 </p>
 
-### Frontend
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind"/>
-</p>
-
-### Backend, AI & Databases
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,pytorch"/>
-</p>
-
-### Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+### ⚙️ AI/ML, Systems & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,mongodb,mysql,docker,linux,threejs,git,github" />
 </p>
 
 ---
 
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=DAZZLER0&theme=tokyonight&hide_border=true"/>
-</p>
-
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DAZZLER0&theme=tokyo-night"/>
-</p>
-
----
-
-# 🌱 Currently Learning
-
-- Low-Latency Systems Architecture
-- Quantitative Trading Mechanics
-- Advanced Inter-Process Communication (IPC)
-- 3D Kinematics and AI Integration
-- Competitive Programming & Algorithmic Optimization
-
----
-
-# 📫 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/ananttiwary007
-- GitHub: https://github.com/DAZZLER0
-- LeetCode: https://leetcode.com/u/ananttiwary007/
-- Email: ananttiwary007@gmail.com
-
----
+## 📈 GitHub Metrics
 
 <div align="center">
+  
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=DAZZLER0&show_icons=true&theme=tokyonight&hide_border=true&title_color=7AA2F7&icon_color=BB9AF7&text_color=C0CAF5&bg_color=1A1B26" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DAZZLER0&theme=tokyonight&hide_border=true&fire=F7768E&ring=7AA2F7&currStreakNum=C0CAF5" alt="GitHub Streak" width="48%" />
 
-### ⭐ Thanks for visiting my profile!
+  <br/><br/>
+  
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DAZZLER0&layout=compact&theme=tokyonight&hide_border=true&title_color=7AA2F7&text_color=C0CAF5&bg_color=1A1B26" alt="Top Languages" width="60%" />
+
+  <br/><br/>
+
+  <!-- Contribution Snake Animation (Requires GitHub Action setup to generate the SVG) -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DAZZLER0/DAZZLER0/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DAZZLER0/DAZZLER0/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/DAZZLER0/DAZZLER0/output/github-contribution-grid-snake.svg">
+  </picture>
 
 </div>
+
+---
+
+## 🌱 Currently Exploring
+
+- **Agentic AI & Tool Use:** Multi-provider LLM streaming architectures, LangGraph workflows, and context-window optimization.
+- **Systems & Sandboxing:** Lock-free data structures in C++, containerized execution environments, and low-latency IPC.
+- **Full-Stack Architecture:** Production-grade TypeScript, real-time WebSockets, and scalable backend design.
